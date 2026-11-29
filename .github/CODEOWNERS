@@ -1,0 +1,5 @@
+# CODEOWNERS: automatic review requests.
+# The required approval on main (branch protection) accepts a review from
+# any code owner; all four repository admins own every path, so each
+# maintainer's pull requests can be reviewed by any of the other three.
+* @zonca @csirving @mahidhar @mkandes
