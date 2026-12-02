@@ -10,7 +10,7 @@
 
   The anchor-to-page mapping is maintained in URL_MIGRATION.md. The
   script assumes the new site is deployed at its official address,
-  https://expanse.sdsc.edu (GitHub Pages); deploy it only after the DNS
+  https://expanse-docs.sdsc.edu (GitHub Pages); deploy it only after the DNS
   change is in place.
 
   Verified headlessly (Chromium): each of the 14 anchors plus the
@@ -35,7 +35,7 @@
     "narrow-wysiwyg-14": "/citations"
   };
   window.location.replace(
-    "https://expanse.sdsc.edu" +
+    "https://expanse-docs.sdsc.edu" +
     (map[window.location.hash.replace("#", "")] || "/")
   );
 })();
