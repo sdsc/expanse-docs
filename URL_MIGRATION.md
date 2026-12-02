@@ -40,6 +40,9 @@ on the live site.
 
 ## Notes
 
+- The ready-to-paste redirect script built from this table is
+  `old-page-redirect.html` in this repository; deploy it on the old page
+  after the DNS change to expanse.sdsc.edu is in place.
 - The old page cannot send per-anchor HTTP redirects (the anchor never reaches
   the server). The redirect on the old page should therefore be a small script
   that reads `window.location.hash` and forwards to the mapped page, falling

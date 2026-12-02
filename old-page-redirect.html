@@ -1,0 +1,42 @@
+<!--
+  Redirect snippet for the legacy Expanse user guide page:
+  https://www.sdsc.edu/systems/expanse/user_guide.html
+
+  The old page's 14 sections are addressed by #narrow-wysiwyg-1 through
+  #narrow-wysiwyg-14, anchors that never reach the server, so an HTTP
+  redirect cannot map them individually. Installing this snippet in the
+  old page's <head> forwards every old link to the matching page of the
+  new site; unknown or missing anchors fall back to the site root.
+
+  The anchor-to-page mapping is maintained in URL_MIGRATION.md. The
+  script assumes the new site is deployed at its official address,
+  https://expanse.sdsc.edu (GitHub Pages); deploy it only after the DNS
+  change is in place.
+
+  Verified headlessly (Chromium): each of the 14 anchors plus the
+  no-anchor and unknown-anchor fallbacks lands on the intended page.
+-->
+<script>
+(function () {
+  var map = {
+    "narrow-wysiwyg-1": "/",
+    "narrow-wysiwyg-2": "/system-access",
+    "narrow-wysiwyg-3": "/modules",
+    "narrow-wysiwyg-4": "/account-management",
+    "narrow-wysiwyg-5": "/job-charging",
+    "narrow-wysiwyg-6": "/compiling",
+    "narrow-wysiwyg-7": "/running-jobs",
+    "narrow-wysiwyg-8": "/gpu-nodes",
+    "narrow-wysiwyg-9": "/data-movement",
+    "narrow-wysiwyg-10": "/storage",
+    "narrow-wysiwyg-11": "/expanse-ai",
+    "narrow-wysiwyg-12": "/composable-systems",
+    "narrow-wysiwyg-13": "/software",
+    "narrow-wysiwyg-14": "/citations"
+  };
+  window.location.replace(
+    "https://expanse.sdsc.edu" +
+    (map[window.location.hash.replace("#", "")] || "/")
+  );
+})();
+</script>
