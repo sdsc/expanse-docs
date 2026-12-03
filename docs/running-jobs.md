@@ -21,7 +21,7 @@ The limits for each partition are noted in the table below. _Partition limits ar
 | nairr-gpu      | 48 hrs       | 4             | 4                | 8 (32 Tres GPU)           | 1             | Exclusive access to the NAIRR GPU nodes                                                        |
 | gpu-shared     | 48 hrs       | 1             | 24               | 24 (24 Tres GPU)          | 1             | Single-node job using fewer than 4 GPUs                                                        |
 | ind-gpu-shared | 48 hrs       | 1             | 24               | 24 (24 Tres GPU)          | 1             | Single-node job using fewer than 4 Industry GPUs                                               |
-| nairr-gpu-shared | 48 hrs     | 1             | 16               | 16 (16 Tres GPU)          | 1             | Single-node job using fewer than 4 NAIRR GPUs                                                  |
+| nairr-gpu-shared | 48 hrs     | 1             | 16               | 16(16 Tres GPU)          | 1             | Single-node job using fewer than 4 NAIRR GPUs                                                  |
 | large-shared   | 48 hrs       | 1             | 1                | 4                         | 1             | Single-node jobs using large memory up to 2 TB (minimum memory required 256G)                   |
 | debug          | 30 min       | 2             | 1                | 2                         | 1             | Priority access to shared nodes set aside for testing of jobs with short walltime and limited resources |
 | gpu-debug      | 30 min       | 2             | 1                | 2                         | 1             | Priority access to gpu-shared nodes set aside for testing of jobs with short walltime and limited resources; _max two gpus per job_ |
@@ -89,7 +89,7 @@ srun --mpi=pmi2 -n 256 ../hello_mpi
 ```
 
 - _Expanse requires users to enter a valid project name; users can list valid project by running the `expanse-client` script._
-- _Expanse requires users to include memory, by using --mem=0 for compute partition the job will be allocated all the available memory on the node_
+- _Expanse requires users to include memory , by using --mem=0 for compute partition the job will be allocated all the avialble memory on the node_
 
 ### Basic OpenMP Job
 
