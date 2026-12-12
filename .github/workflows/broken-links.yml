@@ -65,6 +65,8 @@ jobs:
       #   403 to every server-side client (bot walls, confirmed with a
       #   browser user agent); these links cannot be verified
       #   programmatically and work in browsers.
+      # - authenticator.en.uptodown.com: bot wall; 404/410 to
+      #   server-side clients, works in browsers.
       # - mailto: not checked (lychee default).
       - name: Check links
         run: |
@@ -74,5 +76,6 @@ jobs:
             --exclude 'portal\.expanse\.sdsc\.edu' \
             --exclude '^https://(dl\.acm\.org|doi\.org/10\.1145)/' \
             --exclude '^https://software\.intel\.com/' \
+            --exclude '^https://authenticator\.en\.uptodown\.com/' \
             './docs/**/*.md' \
             README.md
