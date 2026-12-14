@@ -20,7 +20,7 @@ module load aocc
 
 For more information on the AMD compilers: [flang | clang ] -help
 
-| Language | Serial   | MPI      | OpenMP     | MPI+OpenMP      |
+|          | Serial   | MPI      | OpenMP     | MPI+OpenMP      |
 | ------- | -------- | -------- | ---------- | --------------- |
 | Fortran | flang    | mpif90   | ifort -mp  | mpif90 -fopenmp |
 | C       | clang    | mpiclang | icc -lomp  | mpicc -fopenmp  |
@@ -53,7 +53,7 @@ mpicc -o pdpttr.exe pdpttr.c \
 
 For more information on the Intel compilers: [ifort | icc | icpc] -help
 
-| Language | Serial | MPI    | OpenMP         | MPI+OpenMP      |
+|        | Serial | MPI    | OpenMP         | MPI+OpenMP      |
 | ------- | ------ | ------ | -------------- | --------------- |
 | Fortran | ifort  | mpif90 | ifort -qopenmp | mpif90 -qopenmp |
 | C       | icc    | mpicc  | icc -qopenmp   | mpicc -qopenmp  |
@@ -73,7 +73,7 @@ For AVX support, compile with `-fast`.
 
 For more information on the PGI compilers: man [pgf90 | pgcc | pgCC]
 
-| Language | Serial | MPI    | OpenMP    | MPI+OpenMP     |
+|        | Serial | MPI    | OpenMP    | MPI+OpenMP     |
 | ------- | ------ | ------ | --------- | -------------- |
 | Fortran | pgf90  | mpif90 | pgf90 -mp | mpif90 -mp     |
 | C       | pgcc   | mpicc  | pgcc -mp  | mpicc -mp      |
@@ -91,7 +91,7 @@ For AVX support, compile with -march=core-avx2. Note that AVX support is only av
 
 For more information on the GNU compilers: `man [gfortran | gcc | g++]`
 
-| Language | Serial   | MPI    | OpenMP            | MPI+OpenMP      |
+|        | Serial   | MPI    | OpenMP            | MPI+OpenMP      |
 | ------- | -------- | ------ | ----------------- | --------------- |
 | Fortran | gfortran | mpif90 | gfortran -fopenmp | mpif90 -fopenmp |
 | C       | gcc      | mpicc  | gcc -fopenmp      | mpicc -fopenmp  |

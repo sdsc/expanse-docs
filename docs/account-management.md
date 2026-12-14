@@ -18,10 +18,10 @@ The script uses the 'sdsc' module, which is loaded by default.
 [user@login01 ~]$ module load sdsc
 ```
 
-To review your available projects on Expanse resource use the 'user' parameter and '-r' to designate a resource. If no resource is designated expanse data will be shown by default.
+To review your available projects on Expanse resource use the 'user' parameter and '-r' to desginate a resource. If no resouce is designated expanse data will be shown by default.
 
 ```bash
-[user@login01 ~]$ expanse-client user -r expanse
+user@login01 ~]$ expanse-client user -r expanse
  Resource expanse
 ╭───┬─────────────┬─────────┬────────────┬──────┬───────────┬─────────────────╮
 │   │ NAME        │ PROJECT │ TG PROJECT │ USED │ AVAILABLE │ USED BY PROJECT │
@@ -44,7 +44,7 @@ expanse_industry_gpu
 To review project details, use the 'project' parameter followed by an eligible project. (use -p option to report with out formatting):
 
 ```bash
-[user@login01 ~]$ expanse-client project ddp386 -p
+user@login01 ~]$ expanse-client project ddp386 -p
  Resource expanse
  Project ddp386
  TG Project
