@@ -27,7 +27,7 @@
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "@lhci/cli": "0.17.0",
+    "@lhci/cli": "0.18.0",
     "patch-package": "8.0.1"
   },
   "overrides": {
